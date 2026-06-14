@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Gallery - Interactive Image Collection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Nature Gallery</h1>
+        <p>Explore our curated collection of mountain, beach, forest, and waterfall photography.</p>
+    </header>
+
+    <div class="filter-container" id="filterContainer">
+        <button class="filter-btn active" data-filter="all">
+            All
+        </button>
+        <button class="filter-btn" data-filter="Mountain">
+            Mountain
+        </button>
+        <button class="filter-btn" data-filter="Beach">
+            Beach
+        </button>
+        <button class="filter-btn" data-filter="Forest">
+            Forest
+        </button>
+        <button class="filter-btn" data-filter="Waterfall">
+            Waterfall
+        </button>
+    </div>
+
+    <div class="gallery-container">
+        <div class="gallery-grid" id="galleryGrid">
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+
+            <button class="lightbox-nav next" id="lightboxNext" aria-label="Next">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+
+            <div class="lightbox-image-container">
+                <div class="lightbox-loader" id="lightboxLoader" aria-hidden="true"></div>
+                <img id="lightboxImg" src="" alt="">
+                <div class="lightbox-info">
+                    <h2 id="lightboxTitle"></h2>
+                    <p id="lightboxCategory"></p>
+                </div>
+            </div>
+
+            <div class="lightbox-counter" id="lightboxCounter">1 / 12</div>
+            <div class="swipe-hint">Swipe to navigate</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
